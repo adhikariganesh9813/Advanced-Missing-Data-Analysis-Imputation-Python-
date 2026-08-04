@@ -1,4 +1,4 @@
-# Advanced Missing Data Handling (Python)
+# Advanced Missing Data Analysis & Imputation (Python) - Missing Data Handling
 
 End-to-end notebooks covering advanced missing-data detection and imputation strategies on an Excel dataset. The project explores custom missing-value markers, summary reporting, visualization, statistical imputation, encoding, and KNN-based imputation.
 
